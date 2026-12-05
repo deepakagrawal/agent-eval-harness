@@ -1,0 +1,8 @@
+{"id": "arith-1", "kind": "arithmetic", "grader": "numeric_tolerance", "prompt": "A warehouse had 240 units. It shipped 75 and then 48. How many units remain left?", "expected": 117}
+{"id": "arith-2", "kind": "arithmetic", "grader": "numeric_tolerance", "prompt": "What is the total of 19, 26, and 34?", "expected": 79}
+{"id": "arith-3", "kind": "arithmetic", "grader": "numeric_tolerance", "prompt": "A class splits 12 students into each of 6 groups. How many students in total?", "expected": 72}
+{"id": "extract-1", "kind": "extraction", "grader": "json_fields", "prompt": "Please send the signed form to maria.chen@example.com before the review on 2027-01-15.", "expected": {"email": "maria.chen@example.com", "date": "2027-01-15"}}
+{"id": "extract-2", "kind": "extraction", "grader": "json_fields", "prompt": "Reach out to omar.r@example.org; the deadline is 2026-12-01.", "expected": {"email": "omar.r@example.org", "date": "2026-12-01"}}
+{"id": "class-1", "kind": "classification", "grader": "exact_match", "prompt": "Review: The new dashboard is fast and the team is happy with it.", "expected": "positive"}
+{"id": "class-2", "kind": "classification", "grader": "exact_match", "prompt": "Review: It broke twice this week and support never replied.", "expected": "negative"}
+{"id": "summ-1", "kind": "summarization_check", "grader": "contains_all", "prompt": "The migration finished ahead of schedule. Costs rose slightly in the second quarter.", "expected": ["migration", "schedule"]}
